@@ -1,6 +1,6 @@
 # NYC Spots
 
-> NYC Spots is a free, mobile-friendly map and guide of 460 things to do in and around New York City: date ideas, 172 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,396 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
+> NYC Spots is a free, mobile-friendly map and guide of 469 things to do in and around New York City: date ideas, 176 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,396 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
 
 ## Pages
 
@@ -23,21 +23,21 @@
 - Classes and workshops: 10
 - Activities and sports: 25
 - Shops and malls: 22
-- Halloween in NYC: 4
-- Christmas and holiday events in NYC: 39
+- Halloween in NYC: 5
+- Christmas and holiday events in NYC: 40
 - Fireworks and parades in NYC: 11
-- Seasonal events: 11
+- Seasonal events: 18
 - Day trips from NYC: 26
 
 ## Questions and answers
 
 ### What are free things to do in New York City?
 
-The NYC Spots guide lists 172 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
+The NYC Spots guide lists 176 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
 
 ### What are good date ideas in NYC?
 
-NYC Spots has 460 ideas, with 66 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
+NYC Spots has 469 ideas, with 66 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
 
 ### Where can I find a free public restroom in NYC?
 
@@ -69,11 +69,11 @@ Yes, for now. The City Council voted on Oct 22, 2026 to end horse-drawn carriage
 
 ### What are indoor things to do in NYC on a rainy or cold day?
 
-Use the Indoor filter on the NYC Spots map: 323 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 202 places, such as parks, views, and walks.
+Use the Indoor filter on the NYC Spots map: 327 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 208 places, such as parks, views, and walks.
 
 ### When are the next fireworks and parades in NYC?
 
-Coming up as of December 16, 2026: Lunar New Year Parade, Sun, Feb 21, 2027, 1 PM from Mott and Canal Sts; St. Patrick's Day Parade, Wed, Mar 17, 2027, 11 AM, on Fifth Ave from 44th to 79th St; National Puerto Rican Day Parade, June 13, 2027; German-American Steuben Parade, Sat, Sep 18, 2027 at noon (anticipated date). Fireworks change often; the FDNY permitted list is on NYC311.
+Coming up as of December 16, 2026: Lunar New Year Parade, Sun, Feb 21, 2027, 1 PM from Mott and Canal Sts; St. Patrick's Day Parade, Wed, Mar 17, 2027, 11 AM, on Fifth Ave from 44th to 79th St; National Puerto Rican Day Parade, June 13, 2027; German-American Steuben Parade, Sat, Sep 18, 2027 at noon (anticipated date); Village Halloween Parade, October 31, 2027; Macy's Thanksgiving Day Parade, November 25, 2027. Fireworks change often; the FDNY permitted list is on NYC311.
 
 ### Which New York City restaurants have Michelin stars?
 
