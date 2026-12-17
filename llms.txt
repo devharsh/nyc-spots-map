@@ -1,6 +1,6 @@
 # NYC Spots
 
-> NYC Spots is a free, mobile-friendly map and guide of 472 things to do in and around New York City: date ideas, 179 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,406 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
+> NYC Spots is a free, mobile-friendly map and guide of 472 things to do in and around New York City: date ideas, 179 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,414 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
 
 ## Pages
 
@@ -49,7 +49,7 @@ Every LinkNYC kiosk has two USB charging ports (power only, so bring your own ca
 
 ### Where can I get free Wi-Fi in NYC?
 
-LinkNYC kiosks offer free Wi-Fi (join LinkNYC Free Wi-Fi and sign in with an email), and 237 public library branches of the New York Public Library, Brooklyn Public Library, Queens Public Library, and Jersey City Free Public Library offer free Wi-Fi. Brookfield Place Winter Garden, Time Out Market New York, World Trade Center Oculus, Moynihan Train Hall, Port Authority Bus Terminal, Manhattan West plaza, JFK Airport (all terminals), Newark Airport (all terminals), and LaGuardia Airport (all terminals) also offer free Wi-Fi. Turn on the Wi-Fi layer on the map and tap Nearest Wi-Fi.
+LinkNYC kiosks offer free Wi-Fi (join LinkNYC Free Wi-Fi and sign in with an email), and 245 public library branches of the New York Public Library, Brooklyn Public Library, Queens Public Library, and Jersey City Free Public Library offer free Wi-Fi. Brookfield Place Winter Garden, Time Out Market New York, World Trade Center Oculus, Moynihan Train Hall, Port Authority Bus Terminal, Manhattan West plaza, JFK Airport (all terminals), Newark Airport (all terminals), and LaGuardia Airport (all terminals) also offer free Wi-Fi. Turn on the Wi-Fi layer on the map and tap Nearest Wi-Fi.
 
 ### Where can I buy loose-leaf tea or drink fresh-brewed chai in NYC?
 
