@@ -1,6 +1,6 @@
 # NYC Spots
 
-> NYC Spots is a free, mobile-friendly map and guide of 475 things to do in and around New York City: date ideas, 182 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
+> NYC Spots is a free, mobile-friendly map and guide of 477 things to do in and around New York City: date ideas, 182 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
 
 ## Pages
 
@@ -16,7 +16,7 @@
 - Boat rides and ferries: 3
 - Museums and galleries: 41
 - Shows and nightlife: 19
-- Food and drink: 53
+- Food and drink: 55
 - Dinner and a show: 8
 - Michelin-starred restaurants (2025 New York guide): 72
 - Games and play: 18
@@ -37,7 +37,7 @@ The NYC Spots guide lists 182 free places and events, including Brooklyn Bridge,
 
 ### What are good date ideas in NYC?
 
-NYC Spots has 475 ideas, with 68 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
+NYC Spots has 477 ideas, with 68 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
 
 ### Where can I find a free public restroom in NYC?
 
@@ -69,7 +69,7 @@ Yes, for now. The City Council voted on Oct 22, 2026 to end horse-drawn carriage
 
 ### What are indoor things to do in NYC on a rainy or cold day?
 
-Use the Indoor filter on the NYC Spots map: 331 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 210 places, such as parks, views, and walks.
+Use the Indoor filter on the NYC Spots map: 333 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 211 places, such as parks, views, and walks.
 
 ### When are the next fireworks and parades in NYC?
 
