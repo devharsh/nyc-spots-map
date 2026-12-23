@@ -1,22 +1,28 @@
 # NYC Spots
 
-> NYC Spots is a free, mobile-friendly map and guide of 708 things to do in and around New York City: date ideas, 330 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
+> NYC Spots is a free, mobile-friendly map and guide of 856 things to do in and around New York City: date ideas, 432 free activities, landmarks and views, historic places, famous statues, waterfalls, hiking trails, cheap beer and BYOB spots, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
 
 ## Pages
 
-- [NYC Spots map](https://devharsh.github.io/nyc-spots-map/): interactive map with filters by type, cost, indoor or outdoor, and search; layers for public restrooms, free Wi-Fi and charging, free drinking water, and Central Park horse carriage stands; Nearest restroom, Wi-Fi, and water buttons.
+- [NYC Spots map](https://devharsh.github.io/nyc-spots-map/): interactive map with filters by type, cost, indoor or outdoor, and search; layers for public restrooms, free Wi-Fi and charging, free drinking water, Central Park horse carriage stands, city landmarks, statues, old fallout shelter signs, and park trails; Nearest restroom, Wi-Fi, and water buttons.
 - [NYC Spots guide](https://devharsh.github.io/nyc-spots-map/guide.html): every place as plain text, grouped by type, with costs, dates, tips, sources, and answers to common questions.
 
 ## What is in it
 
-- NYC landmarks: 57
-- Views and observation decks: 15
-- Parks and waterfront: 59
+- NYC landmarks: 36
+- Historic places in and around NYC: 48
+- Famous statues and monuments: 48
+- Views and observation decks: 14
+- Parks and waterfront: 56
+- Hiking trails in and near NYC: 24
+- Waterfalls in and near NYC: 21
 - Zoos and gardens: 11
 - Boat rides and ferries: 3
-- Museums and galleries: 70
+- Museums and galleries: 65
 - Shows and nightlife: 33
 - Food and drink: 66
+- Cheap beer in NYC: 15
+- BYOB restaurants in NYC, Jersey City and Hoboken: 25
 - Dinner and a show: 8
 - Michelin-starred restaurants (2025 New York guide): 72
 - Games and play: 18
@@ -27,17 +33,17 @@
 - Christmas and holiday events in NYC: 47
 - Fireworks and parades in NYC: 32
 - Seasonal events: 43
-- Day trips from NYC: 90
+- Day trips from NYC: 87
 
 ## Questions and answers
 
 ### What are free things to do in New York City?
 
-The NYC Spots guide lists 330 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
+The NYC Spots guide lists 432 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
 
 ### What are good date ideas in NYC?
 
-NYC Spots has 708 ideas, with 88 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Aladdin on Broadway, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
+NYC Spots has 856 ideas, with 87 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Aladdin on Broadway, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
 
 ### Where can I find a free public restroom in NYC?
 
@@ -67,9 +73,33 @@ Turn on the water layer on the NYC Spots map, or tap Nearest water, to see 3,657
 
 Yes, for now. The City Council voted on Oct 22, 2026 to end horse-drawn carriage rides by June 1, 2028. Carriages line up inside the park at East Drive at Grand Army Plaza, Center Drive at Sixth Avenue, and West Drive at Seventh Avenue, per the Central Park Conservancy. The city's maximum fare is up to $72.22 for the first 20 minutes, then up to $28.89 for each extra 10 minutes, per carriage (city maximum since May 3, 2025); tip not included. Rides start at 10 AM on weekdays and 9 AM on weekends, and horses go back to the stable at 90 F or hotter and at 18 F or colder.
 
+### What are the most famous statues and monuments in New York City?
+
+NYC Spots lists 48, including Atlas and Prometheus at Rockefeller Center, Balto, Soldiers' and Sailors' Arch, Brooklyn, Statue of Liberty and Ellis Island, Washington Square Arch, and Women's Rights Pioneers Monument. Turn on the Statues layer to see 530 more from city data.
+
+### Are there waterfalls in New York City?
+
+Yes. In the city, try Greenacre Park, Morningside Park waterfall, Paley Park, River Park waterfall, Bronx River, and Waterfalls in the Ravine, Central Park. Farther out are Hemlock Falls, South Mountain Reservation, Kaaterskill Falls, Paterson Great Falls National Historical Park, and Raymondskill Falls. City fountains and small falls may be off in cold months.
+
+### Which hikes near New York City can I reach by train?
+
+Appalachian Trail at Pawling, Bull Hill (Mount Taurus), Harriman State Park from Tuxedo, Little Stony Point, Mount Beacon, Van Cortlandt Park history loop, and Walkway Over the Hudson are close to a subway or train stop. Breakneck Ridge is closed until 2027. The Park trails layer also draws about 190 miles of trails in 71 city parks.
+
+### Are the old fallout shelters in New York City still open?
+
+No. The yellow and black signs are Cold War leftovers, and the city says the shelters are no longer active. The map shows 124 places where volunteers recorded a sign, as history only. In a real emergency, the city says to get inside the nearest building, stay inside, and stay tuned.
+
+### Where can I get a $1 beer in New York City?
+
+NYC Spots could not confirm a regular $1 beer in December 2026. The lowest prices found are about $1.50 to $3, for example at Connie O's, El Paraiso, Inwood Bar and Grill, Post No Bills, and Putnam's Pub and Cooker. Prices change, so ask before you order. Bars are for ages 21 and over.
+
+### Which New York restaurants let you bring your own bottle?
+
+NYC Spots lists 25 BYOB restaurants, including Corto, Hamido Seafood, Lucali, SriPraPhai, and Tikka Indian Grill, Park Slope. Some allow it only one night a week, and some charge corkage, so call first.
+
 ### What are indoor things to do in NYC on a rainy or cold day?
 
-Use the Indoor filter on the NYC Spots map: 462 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 339 places, such as parks, views, and walks.
+Use the Indoor filter on the NYC Spots map: 525 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 448 places, such as parks, views, and walks.
 
 ### When are the next fireworks and parades in NYC?
 
@@ -98,4 +128,8 @@ Prices, hours, and dates were checked in December 2026, mostly on official sites
 - Hand-checked restrooms and Wi-Fi near Times Square: the Port Authority World Trade Center page, Moynihan Train Hall, Manhattan West, NJ Transit, NJ State Parks, NYC City Planning's POPS list, and the Wanderu Port Authority Bus Terminal guide.
 - Horse carriages: Central Park Conservancy (pick-up lines), NYC Department of Consumer and Worker Protection (maximum fares), City and State New York (October 22, 2026 Council vote).
 - Michelin stars: the 2025 New York guide.
+- Landmarks: NYC Open Data, Individual Landmark Sites (buis-pvji), last updated December 3, 2026.
+- Statues and monuments: NYC Open Data, NYC Parks Monuments (6rrm-vxj9), last updated October 13, 2026, and Public Design Commission Outdoor Public Art Inventory (2pg3-gcaa).
+- Park trails: NYC Open Data, Parks Trails (vjbm-hsyr), last updated December 15, 2026.
+- Old fallout shelter signs: a volunteer Google map, Fallout Shelters in New York City, saved December 23, 2026, with addresses checked against the city's address search. Not working shelters.
 - Map tiles: OpenStreetMap contributors.
