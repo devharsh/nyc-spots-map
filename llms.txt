@@ -1,6 +1,6 @@
 # NYC Spots
 
-> NYC Spots is a free, mobile-friendly map and guide of 569 things to do in and around New York City: date ideas, 245 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
+> NYC Spots is a free, mobile-friendly map and guide of 607 things to do in and around New York City: date ideas, 276 free activities, landmarks and views, 72 Michelin-starred restaurants, shows, fireworks and parades, Halloween and holiday events, and day trips. It also maps 983 free public restrooms and 2,444 spots with free Wi-Fi or phone charging, and shows a blue You are here dot with distances. Prices, hours, and dates were checked in December 2026, mostly on official sites, and most places link the sources used to check them.
 
 ## Pages
 
@@ -9,12 +9,12 @@
 
 ## What is in it
 
-- NYC landmarks: 46
-- Views and observation decks: 11
-- Parks and waterfront: 43
+- NYC landmarks: 50
+- Views and observation decks: 12
+- Parks and waterfront: 50
 - Zoos and gardens: 11
 - Boat rides and ferries: 3
-- Museums and galleries: 43
+- Museums and galleries: 67
 - Shows and nightlife: 19
 - Food and drink: 60
 - Dinner and a show: 8
@@ -25,19 +25,19 @@
 - Shops and malls: 22
 - Halloween in NYC: 25
 - Christmas and holiday events in NYC: 45
-- Fireworks and parades in NYC: 31
-- Seasonal events: 40
+- Fireworks and parades in NYC: 32
+- Seasonal events: 41
 - Day trips from NYC: 35
 
 ## Questions and answers
 
 ### What are free things to do in New York City?
 
-The NYC Spots guide lists 245 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
+The NYC Spots guide lists 276 free places and events, including Brooklyn Bridge, Central Park, Staten Island Ferry, The High Line, and Grand Central Terminal. Each one shows its hours or dates, and most link to an official source.
 
 ### What are good date ideas in NYC?
 
-NYC Spots has 569 ideas, with 70 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
+NYC Spots has 607 ideas, with 71 in views, dinner and a show, shows and nightlife, classes, boat rides, and games, for example 230 Fifth Rooftop Bar, Benihana, Birdland Jazz Club, Beginner Salsa 101 at Nieves Latin Dance Studio, and Circle Line Sightseeing cruises. Filter the map by cost to find free or cheap dates.
 
 ### Where can I find a free public restroom in NYC?
 
@@ -69,7 +69,7 @@ Yes, for now. The City Council voted on Oct 22, 2026 to end horse-drawn carriage
 
 ### What are indoor things to do in NYC on a rainy or cold day?
 
-Use the Indoor filter on the NYC Spots map: 369 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 279 places, such as parks, views, and walks.
+Use the Indoor filter on the NYC Spots map: 396 places are fully or partly indoors, such as museums, shows, food halls, classes, and games. The Outdoor filter shows 296 places, such as parks, views, and walks.
 
 ### When are the next fireworks and parades in NYC?
 
