@@ -8,7 +8,7 @@
 
 <img src="docs/screenshot-phone.png" alt="The NYC Spots map on a phone, with the list in a bottom sheet" width="300">
 
-NYC Spots is a free, mobile-friendly map and guide of things to do in and around New York City. It covers date ideas, free things to do, landmarks and views, historic places, famous statues and monuments, parks, hiking trails, waterfalls, museums, food, cheap beer, BYOB and Michelin-starred restaurants, shows and nightlife, classes, fireworks and parades, Halloween and Christmas events, and day trips from NYC. It also maps free public restrooms, free Wi-Fi and phone charging, free drinking water, and the Central Park horse carriage stands near you. Each place lists its cost, hours or dates, and a tip, and most link the sources used to check them.
+NYC Spots is a free, mobile-friendly map and guide of things to do in and around New York City. It covers date ideas, free things to do, landmarks and views, historic places, famous statues and monuments, parks, hiking trails, waterfalls, museums, food, cheap beer, BYOB and Michelin-starred restaurants, live demonstrations and immersive shows, shows and nightlife, classes, fireworks and parades, Halloween and Christmas events, and day trips from NYC. It also maps free public restrooms, free Wi-Fi and phone charging, free drinking water, and the Central Park horse carriage stands near you. Each place lists its cost, hours or dates, and a tip, and most link the sources used to check them.
 
 ## What you can do
 
